@@ -1,0 +1,149 @@
+.platform {
+  background: #17304a;
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+}
+.Platform aside {
+  background: #172039;
+}
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+.metrics button {
+  padding: 19px 16px;
+  flex-direction: column;
+  align-items: start;
+  gap: 6px;
+}
+.metrics strong {
+  font-size: 26px;
+  letter-spacing: -0.7px;
+}
+.metrics button:first-child {
+  background: #0a6d64;
+  color: white;
+}
+.metrics button:first-child small {
+  color: white;
+}
+.workload {
+  padding: 0;
+  min-height: 21px;
+  border: 0;
+  justify-content: space-between;
+}
+.workload span {
+  width: 105px;
+  text-align: left;
+}
+.workload small {
+  width: 65px;
+  text-align: right;
+}
+progress {
+  accent-color: #08766c;
+  flex: 1;
+  min-width: 0;
+  height: 12px;
+}
+.chart {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 2px;
+  flex: 1;
+  min-height: 210px;
+  background: repeating-linear-gradient(
+    0deg,
+    #e8edf2 0 1px,
+    transparent 1px 25%
+  );
+}
+.chart button {
+  display: flex;
+  flex-direction: column;
+  background: none;
+  border: none;
+  min-width: 0;
+  flex: 1;
+  padding: 0;
+}
+.chart button:hover {
+  background: #eaf6f3;
+}
+.chart button i {
+  width: 60%;
+  background: #11877c;
+  border-radius: 6px 6px 0 0;
+}
+.chart small {
+  font-size: 11px;
+}
+.public {
+  margin: 5vh auto;
+  max-width: 480px;
+  padding: 16px;
+}
+.public .brand {
+  color: #10243a;
+}
+.narrow summary {
+  text-transform: none;
+}
+.narrow label:first-letter {
+  text-transform: uppercase;
+}
+.Technician .sticky {
+  width: 100%;
+}
+@media (max-width: 1000px) {
+  .metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .metrics strong {
+    font-size: 21px;
+  }
+}
+@media (max-width: 700px) {
+  .metrics {
+    gap: 7px;
+  }
+  .metrics button {
+    padding: 12px;
+  }
+  .metrics strong {
+    font-size: 19px;
+  }
+  .chart small {
+    font-size: 10px;
+  }
+
+  .narrow .identity {
+    flex-wrap: wrap;
+  }
+}
+
+.steps {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+}
+.steps small {
+  flex: 1;
+  border-top: 3px solid #dce4ec;
+  padding-top: 5px;
+  font-size: 11px;
+}
+.steps .reached {
+  border-color: #098275;
+  color: #086259;
+}
+.Customer .drawer .map {
+  height: 220px;
+}
+.drawer .row.wrap button {
+  min-height: 32px;
+}

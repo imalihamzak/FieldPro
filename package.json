@@ -1,0 +1,41 @@
+{
+  "name": "fieldpro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup:demo": "node server/setup.ts",
+    "dev": "node build.mjs && node server/start.ts",
+    "start": "node server/start.ts",
+    "worker": "node server/worker.ts",
+    "build": "node build.mjs",
+    "lint": "eslint server src shared",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/unit.ts",
+    "test:integration": "node tests/run.mjs foundation && node tests/run.mjs integration",
+    "test:e2e": "node tests/run.mjs browser",
+    "verify": "npm run lint && npm run typecheck && npm test && npm run build && npm run test:integration && npm run test:e2e",
+    "reset:demo": "node server/reset.ts"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "express": "5.3.0",
+    "mongodb": "7.9.1",
+    "bcryptjs": "3.0.3",
+    "lucide-react": "0.474.0",
+    "zod": "4.6.7",
+    "helmet": "8.3.0",
+    "typescript": "6.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "playwright": "1.65.1",
+    "eslint": "9.39.5",
+    "typescript-eslint": "8.76.0",
+    "prettier": "3.9.10",
+    "axe-core": "4.14.1"
+  }
+}
