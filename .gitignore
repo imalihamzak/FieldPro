@@ -1,0 +1,31 @@
+# Installed packages and build outputs
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.cache/
+
+# Local configuration and private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+
+# Logs and test artifacts
+*.log
+.temp/
+test-results/
+playwright-report/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local project notes
+/*-Prompt.md
+/PROGRESS.md
+/docs/PORTFOLIO.md
